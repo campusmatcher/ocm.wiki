@@ -49,7 +49,10 @@
 - Did more research in UI, activities, fragments, intents.
 
 # Week 10
-**Time I have spend:** 4 Hours
+**Time I have spend:** 8 Hours
+
+**What I did:**
+- Struggled with XML files and tried to create pages like in photo.io 
 
 # Week 11
 **Time I have spend:**  0 Hours
