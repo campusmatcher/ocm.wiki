@@ -88,7 +88,7 @@
 
 
 # Week 14
-**Time I have spend:**  20 Hours
+**Time I have spend:**  15 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
