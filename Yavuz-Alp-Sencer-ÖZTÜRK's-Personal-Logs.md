@@ -80,7 +80,7 @@
 - I updated RegisterActivity.java I added User object implementation
 
 # Week 13
-**Time I have spend:**  34 Hours
+**Time I have spend:**  27 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
