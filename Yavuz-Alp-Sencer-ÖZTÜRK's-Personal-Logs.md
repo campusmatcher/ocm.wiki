@@ -38,14 +38,14 @@
 - I couldn't spend much time on the project because of midterms.
 
 # Week 8
-**Time I have spend:** 4 Hours
+**Time I have spend:**  4 Hours
 
 **What I did:**
 - I used Proto.io to create our mockup https://pr.to/O26V0W/ and Draw.io to create our UI Structure design
 - I finished most parts of the UI design
 
 # Week 9
-**Time I have spend:** 6 Hours
+**Time I have spend:**  6 Hours
 
 **What I did:**
 - I finished the construction of a more complex prototype that specifies all the functions of our project.
@@ -53,7 +53,7 @@
 
 
 # Week 10
-**Time I have spend: ** 14 Hours
+**Time I have spend:**  14 Hours
 
 **What I did:**
 - I finished the welcome, login and signup parts
@@ -62,7 +62,7 @@
 - I worked on Main screen (not functioning fully)
 
 # Week 11
-**Time I have spend: ** 2 Hours
+**Time I have spend:**  2 Hours
 
 **What I did:**
 - I could not contribute much due to some of my exams and homework assignments.
@@ -70,7 +70,7 @@
 
 
 # Week 12
-**Time I have spend:** 26 Hours
+**Time I have spend:**  26 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
@@ -80,7 +80,7 @@
 - I updated RegisterActivity.java I added User object implementation
 
 # Week 13
-**Time I have spend: ** 34 Hours
+**Time I have spend:**  34 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
@@ -88,7 +88,7 @@
 
 
 # Week 14
-**Time I have spend: ** 20 Hours
+**Time I have spend:**  20 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
