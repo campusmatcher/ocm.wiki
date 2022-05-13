@@ -20,14 +20,14 @@
 - I followed the Android course we set and developed my first app (counter app)
 
 # Week 5
-**Time I have spend: ** 6 Hours
+**Time I have spend:** 6 Hours
 
 **What I did:**
 - I researched a new resource to help us improve our project.
 - I followed the Android course we set and tried to developed our app's login and signup screen
 
 # Week 6
-**Time I have spend: ** 2 Hours
+**Time I have spend:** 2 Hours
 
 **What I did:**
 
