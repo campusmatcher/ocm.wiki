@@ -24,8 +24,11 @@ Download the apk file and install
 
 ## Compilation
 1- Clone the repo in your local computer
+
 2- Open "OCMProject" using Android Studio
+
 3- Create a Firebase Database
+
 4- Connect your Firebase account
 
 ## How to use:
