@@ -20,14 +20,14 @@
 - I followed the Android course we set and developed my first app (counter app)
 
 # Week 5
-**Time I have spend: **6 Hours
+**Time I have spend: ** 6 Hours
 
 **What I did:**
 - I researched a new resource to help us improve our project.
 - I followed the Android course we set and tried to developed our app's login and signup screen
 
 # Week 6
-**Time I have spend: **2 Hours
+**Time I have spend: ** 2 Hours
 
 **What I did:**
 
@@ -53,7 +53,7 @@
 
 
 # Week 10
-**Time I have spend: **14 Hours
+**Time I have spend: ** 14 Hours
 
 **What I did:**
 - I finished the welcome, login and signup parts
@@ -62,7 +62,7 @@
 - I worked on Main screen (not functioning fully)
 
 # Week 11
-**Time I have spend: **2 Hours
+**Time I have spend: ** 2 Hours
 
 **What I did:**
 - I could not contribute much due to some of my exams and homework assignments.
@@ -80,7 +80,7 @@
 - I updated RegisterActivity.java I added User object implementation
 
 # Week 13
-**Time I have spend: **34 Hours
+**Time I have spend: ** 34 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
@@ -88,7 +88,7 @@
 
 
 # Week 14
-**Time I have spend: **20 Hours
+**Time I have spend: ** 20 Hours
 
 **What I did:**
 - I resolved many bugs and merge conflicts
